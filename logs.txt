@@ -1,0 +1,121 @@
+▲ Next.js 16.1.7 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.237:3000
+- Environments: .env
+
+✓ Starting...
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+✓ Ready in 834ms
+○ Compiling / ...
+⨯ TypeError: Cannot read properties of undefined (reading 'trim')
+    at MessageInput (src/components/chat/MessageInput.tsx:43:41)
+  41 |         <button 
+  42 |           type="submit" 
+> 43 |           disabled={isLoading || !input.trim()}
+     |                                         ^
+  44 |           className="absolute right-3 bottom-3 p-2.5 rounded-lg transition-all hover:bg-blue-50 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent group"
+  45 |         >
+  46 |           <Send className={`h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${isLoading || !input.trim() ? 'text-neutral-300' : 'text-blue-600'}`} /> {
+  digest: '3727132403'
+}
+ GET / 500 in 5.6s (compile: 4.9s, proxy.ts: 58ms, render: 617ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 150ms
+⨯ TypeError: Cannot read properties of undefined (reading 'trim')
+    at MessageInput (src/components/chat/MessageInput.tsx:46:137)
+  44 |           className="absolute right-3 bottom-3 p-2.5 rounded-lg transition-all hover:bg-blue-50 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent group"
+  45 |         >
+> 46 |           <Send className={`h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${isLoading || !input.trim() ? 'text-neutral-300' : 'text-blue-600'}`} />
+     |                                                                                                                                         ^
+  47 |         </button>
+  48 |       </div>
+  49 |     </form> {
+  digest: '3727132403'
+}
+ GET / 500 in 418ms (compile: 70ms, proxy.ts: 16ms, render: 331ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'trim')
+    at MessageInput (src/components/chat/MessageInput.tsx:46:137)
+  44 |           className="absolute right-3 bottom-3 p-2.5 rounded-lg transition-all hover:bg-blue-50 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent group"
+  45 |         >
+> 46 |           <Send className={`h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${isLoading || !input.trim() ? 'text-neutral-300' : 'text-blue-600'}`} />
+     |                                                                                                                                         ^
+  47 |         </button>
+  48 |       </div>
+  49 |     </form> {
+  digest: '3727132403'
+}
+ GET / 500 in 109ms (compile: 38ms, proxy.ts: 12ms, render: 59ms)
+⨯ TypeError: Cannot read properties of undefined (reading 'trim')
+    at MessageInput (src/components/chat/MessageInput.tsx:46:137)
+  44 |           className="absolute right-3 bottom-3 p-2.5 rounded-lg transition-all hover:bg-blue-50 disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent group"
+  45 |         >
+> 46 |           <Send className={`h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 ${isLoading || !input.trim() ? 'text-neutral-300' : 'text-blue-600'}`} />
+     |                                                                                                                                         ^
+  47 |         </button>
+  48 |       </div>
+  49 |     </form> {
+  digest: '3727132403'
+}
+ GET / 500 in 50ms (compile: 10ms, proxy.ts: 3ms, render: 38ms)
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+✓ Compiled in 108ms
+ GET / 200 in 362ms (compile: 53ms, proxy.ts: 6ms, render: 303ms)
+ GET / 200 in 63ms (compile: 8ms, proxy.ts: 6ms, render: 49ms)
+ GET / 200 in 84ms (compile: 22ms, proxy.ts: 19ms, render: 43ms)
+ GET /? 200 in 50ms (compile: 3ms, proxy.ts: 2ms, render: 44ms)
+ GET / 200 in 87ms (compile: 8ms, proxy.ts: 14ms, render: 65ms)
+ GET / 200 in 66ms (compile: 6ms, proxy.ts: 16ms, render: 45ms)
+ GET /? 200 in 42ms (compile: 1796µs, proxy.ts: 4ms, render: 36ms)
+{
+  error: Error [AI_APICallError]: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.
+      at ignore-listed frames {
+    cause: undefined,
+    url: 'https://api.anthropic.com/v1/messages',
+    requestBodyValues: {
+      model: 'claude-haiku-4-5',
+      max_tokens: 10000,
+      temperature: undefined,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: true
+    },
+    statusCode: 400,
+    responseHeaders: {
+      'anthropic-organization-id': '5896585e-e62c-40cc-aff5-773755416226',
+      'cf-cache-status': 'DYNAMIC',
+      'cf-ray': '9de05dea6c612511-SJC',
+      connection: 'keep-alive',
+      'content-encoding': 'gzip',
+      'content-security-policy': "default-src 'none'; frame-ancestors 'none'",
+      'content-type': 'application/json',
+      date: 'Wed, 18 Mar 2026 01:12:03 GMT',
+      'request-id': 'req_011CZ9f2QKz4ns51C7xjgbV4',
+      server: 'cloudflare',
+      'server-timing': 'proxy;dur=80',
+      'strict-transport-security': 'max-age=31536000; includeSubDomains; preload',
+      'transfer-encoding': 'chunked',
+      vary: 'Accept-Encoding',
+      'x-envoy-upstream-service-time': '80',
+      'x-robots-tag': 'none',
+      'x-should-retry': 'false'
+    },
+    responseBody: '{"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."},"request_id":"req_011CZ9f2QKz4ns51C7xjgbV4"}',
+    isRetryable: false,
+    data: { type: 'error', error: [Object] }
+  }
+}
+ POST /api/chat 200 in 1257ms (compile: 883ms, proxy.ts: 19ms, render: 355ms)
+  Reload env: .env
+ GET / 200 in 180ms (compile: 87ms, proxy.ts: 43ms, render: 49ms)
+No ANTHROPIC_API_KEY found, using mock provider
+AI SDK Warning System: To turn off warning logging, set the AI_SDK_LOG_WARNINGS global to false.
+AI SDK Warning (mock / mock-claude-sonnet-4-0): The feature "specificationVersion" is used in a compatibility mode. Using v2 specification compatibility mode. Some features may not be available.
+ POST /api/chat 200 in 12.5s (compile: 90ms, proxy.ts: 2ms, render: 12.5s)
+  Reload env: .env
+ GET / 200 in 159ms (compile: 72ms, proxy.ts: 13ms, render: 74ms)
+✓ Compiled in 152ms
